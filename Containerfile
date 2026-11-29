@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/core-runtime:2.43-builder@sha256:b5dde8558909bd4ea2d308861d3003d0c6cd8e739f6c3ff54fecf9a9fc9e1c53 AS fetch
+FROM registry.access.redhat.com/hi/core-runtime:2.43-builder@sha256:0b1cb132602c345749400c4126505c0874043c0dc22d14066aea4521bdf30d72 AS fetch
 ARG OMP_VERSION
 ARG TARGETARCH
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
