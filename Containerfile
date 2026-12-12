@@ -19,10 +19,10 @@ RUN set -eu; \
     printf '%s\n' "$line" | sha256sum --check --strict -; \
     mv "$asset" omp; chmod 0755 omp; \
     mkdir notices; \
-    for file in LICENSE THIRD-PARTY-NOTICES.txt; do \
-      curl --fail --location --retry 3 "https://raw.githubusercontent.com/can1357/oh-my-pi/$OMP_VERSION/$file" --output "notices/$file"; \
-    done; \
-    curl --fail --location --retry 3 "https://raw.githubusercontent.com/can1357/oh-my-pi/$OMP_VERSION/packages/natives/THIRD-PARTY-NOTICES.txt" --output notices/NATIVE-THIRD-PARTY-NOTICES.txt
+    source="https://raw.githubusercontent.com/can1357/oh-my-pi/$OMP_VERSION"; \
+    curl --fail --location --retry 3 "$source/LICENSE" --output notices/LICENSE; \
+    curl --fail --location --retry 3 "$source/packages/coding-agent/THIRD-PARTY-NOTICES.txt" --output notices/THIRD-PARTY-NOTICES.txt; \
+    curl --fail --location --retry 3 "$source/packages/natives/THIRD-PARTY-NOTICES.txt" --output notices/NATIVE-THIRD-PARTY-NOTICES.txt
 
 FROM registry.access.redhat.com/hi/core-runtime:2.43@sha256:b7819af70cb01a916d11ef82eacc435cfafeb567a074f2f6b2daa996672bcb68
 ARG OMP_VERSION

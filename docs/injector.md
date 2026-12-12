@@ -116,7 +116,7 @@ otherwise a native build derives it from `uname -m`.
 
 Build-time downloads use the tagged official GitHub release and verify the
 chosen artifact against its exact entry in `SHA256SUMS.txt`. The manifest and
-upstream MIT license, repository third-party notices, and native third-party
+upstream MIT license, coding-agent third-party notices, and native third-party
 notices remain in the image under `/usr/share/omp` and `/usr/share/licenses/omp`.
 Checksums from the same release ensure artifact integrity, not independent
 publisher authentication. The upstream release and both hardened base manifest
