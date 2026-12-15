@@ -24,7 +24,7 @@ RUN set -eu; \
     curl --fail --location --retry 3 "$source/packages/coding-agent/THIRD-PARTY-NOTICES.txt" --output notices/THIRD-PARTY-NOTICES.txt; \
     curl --fail --location --retry 3 "$source/packages/natives/THIRD-PARTY-NOTICES.txt" --output notices/NATIVE-THIRD-PARTY-NOTICES.txt
 
-FROM registry.access.redhat.com/hi/core-runtime:2.43@sha256:d729bfedfa764baf7863015c871d668a1224ffbe7e9a0ada62a252dfbd5fe02c
+FROM registry.access.redhat.com/hi/core-runtime:2.43@sha256:d646bd05ccbc3232c709ea4a72a143b0c8403af99a859c2ecba042b06ed5fcf2
 ARG OMP_VERSION
 ARG VCS_REF=unknown
 LABEL org.opencontainers.image.title="OMP Che AI tool injector" \
